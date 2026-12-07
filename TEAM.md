@@ -1,27 +1,15 @@
 # LAB 21 · Nhóm
 
-Tên nhóm: [điền] · Lớp: [L3A / L3B] · Repo: [điền tên repo theo SUBMISSION.md]
+Tên nhóm: cá nhân · Lớp: L3B · Repo: K5-L3B-Track3-Day21-VuDuyKhanh-2A202603865-LoRASFT
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | [điền] (trưởng nhóm) | [điền] | [điền] | [có / chưa] |
-| 2 | [điền] | [điền] | [điền] | [có / chưa] |
-| 3 | [điền] | [điền] | [điền] | [có / chưa] |
-
-Nhóm 1 người chỉ cần điền dòng 1. Xoá các dòng không dùng.
+| 1 | Vũ Duy Khánh (trưởng nhóm) | 2A202603865 | Làm toàn bộ (nhóm 1 người) | chưa |
 
 # Cá nhân
 
-Mỗi thành viên có một mục, đặt tên theo mẫu `## HoVaTen-MSSV` (không dấu).
+## VuDuyKhanh-2A202603865
 
-## NguyenVanA-2201234
-
-- Checkpoint đã làm: [CP1 / CP2 / CP3 / CP4]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
-
-## HoVaTen-MSSV
-
-- Checkpoint đã làm: [điền]
-- Đã làm gì: [viết 2–3 câu]
-- Đóng góp: [số]%
+- Checkpoint đã làm: CP1 / CP2 / CP3 / CP4
+- Đã làm gì: Chạy mask audit trên máy và viết nhận xét. Train LoRA (r=16, all-linear) trên Colab T4, so sánh base (few-shot, prompt tốt nhất) với adapted trên cùng 20 task dev LogiX, đo regression trên SQL, export GGUF f16/Q4_K_M rồi chạy lại. Làm thêm một thí nghiệm phụ ở đường tự do. Viết REPORT.
+- Đóng góp: 100%
