@@ -4,7 +4,7 @@ Tên nhóm: cá nhân · Lớp: L3B · Repo: K5-L3B-Track3-Day21-VuDuyKhanh-2A20
 
 | STT | Họ và tên | MSSV | Vai trò | Đã nộp link LMS |
 |---|---|---|---|---|
-| 1 | Vũ Duy Khánh (trưởng nhóm) | 2A202603865 | Làm toàn bộ (nhóm 1 người) | chưa |
+| 1 | Vũ Duy Khánh (trưởng nhóm) | 2A202603865 | Làm toàn bộ (nhóm 1 người) | rồi |
 
 # Cá nhân
 
